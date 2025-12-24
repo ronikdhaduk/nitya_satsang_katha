@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "537903832297",
+    "project_id": "pcsapp-2316f",
+    "storage_bucket": "pcsapp-2316f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537903832297:android:f261011815d77fef096478",
+        "android_client_info": {
+          "package_name": "com.example.nitya_satsang_katha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "537903832297-hhfo8bk5lu799ppmfgiau2ichukaoiq3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nitya_satsang_katha",
+            "certificate_hash": "0fa72e845194d2e53302be1b83cb758d56c83b52"
+          }
+        },
+        {
+          "client_id": "537903832297-oe0odbt9q6qseh96qdcgtpkpls0e8oei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAWTVVkOpy5P3Dd46jAt1nzwrGApy5PJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "537903832297-oe0odbt9q6qseh96qdcgtpkpls0e8oei.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "537903832297-3p44jgt8ufgu87p61i14k6ang521s4k0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pcs.samved.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537903832297:android:2ef1f8ac048eae88096478",
+        "android_client_info": {
+          "package_name": "com.samved.pcs"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "537903832297-kp0qil80tpjgecuff5ugn24unt22mpvm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.samved.pcs",
+            "certificate_hash": "0fa72e845194d2e53302be1b83cb758d56c83b52"
+          }
+        },
+        {
+          "client_id": "537903832297-oe0odbt9q6qseh96qdcgtpkpls0e8oei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAWTVVkOpy5P3Dd46jAt1nzwrGApy5PJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "537903832297-oe0odbt9q6qseh96qdcgtpkpls0e8oei.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "537903832297-3p44jgt8ufgu87p61i14k6ang521s4k0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pcs.samved.ios"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
